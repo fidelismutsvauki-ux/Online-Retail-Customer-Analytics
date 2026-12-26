@@ -17,23 +17,23 @@ Who are the retailer's best customers, who is likely to leave, and what should t
 ## Key findings
 
 ### Customer segments
-![Segments](visualisations/segments.png)
+![Segments](Visualisations/segments.png)
 
 - Champions are 22% of customers but 72% of revenue.
 - Champions and Loyal customers together are 45% of customers and about 90% of revenue.
 - At Risk and Lost customers together are 30% of customers but only about 3% of revenue.
 
 ### Sales patterns
-![Monthly revenue](visualisations/monthly_revenue.png)
+![Monthly revenue](Visualisations/monthly_revenue.png)
 
 - Revenue peaks in the autumn of both years, ahead of Christmas. December 2011 is incomplete in the data.
 - The UK accounts for about 83.7% of revenue. Ireland, the Netherlands, Germany and France are the main export markets (the country chart below excludes the UK).
 
-![Country share](visualisations/country_share.png)
+![Country share](Visualisations/country_share.png)
 
 - The top product is the Regency Cakestand 3 Tier, followed by the White Hanging Heart T-Light Holder.
 
-![Top products](visualisations/top_products.png)
+![Top products](Visualisations/top_products.png)
 
 ### Churn model
 - Of 5,253 customers who bought before the cutoff, 56% did not buy again in the following three months.
