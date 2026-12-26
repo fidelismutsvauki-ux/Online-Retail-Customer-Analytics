@@ -29,7 +29,7 @@ Who are the retailer's best customers, who is likely to leave, and what should t
 - Revenue peaks in the autumn of both years, ahead of Christmas. December 2011 is incomplete in the data.
 - The UK accounts for about 83.7% of revenue. Ireland, the Netherlands, Germany and France are the main export markets (the country chart below excludes the UK).
 
-![Country share](Visualisations/country_share.png)
+![Country share](Visualisations/country_share .png)
 
 - The top product is the Regency Cakestand 3 Tier, followed by the White Hanging Heart T-Light Holder.
 
